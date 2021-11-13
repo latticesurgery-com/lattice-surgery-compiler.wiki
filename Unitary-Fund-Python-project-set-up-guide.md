@@ -42,3 +42,14 @@ To install the requirements to a virtual env:
 TODO
 
 ### Pre commit hooks:
+
+
+#### Enable pre-commit.ci (2 min)
+ TODO explain what it does
+
+- Go to https://pre-commit.ci/
+- Log in with Githib
+- Authorize the pre-commit ci github app
+- Add an installation
+- Select the organization
+- Under repository access add the desired repository
