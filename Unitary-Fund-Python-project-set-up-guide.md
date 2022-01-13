@@ -36,17 +36,18 @@ Just changing the appropriate `List`s to `Sequence`s in the type annotations sho
 TODO
 
 
-### Packaging and ebnvironment set up with `Setupcfg
+### Packaging and ebnvironment set up with `Setupcfg`
 To install the requirements to a virtual env:
- 
 TODO
 
 ### Pre commit hooks:
+Pre-commit can run checks on your code every time you run `git commit`. It's enabled by adding a `.pre-commit-config.yaml` file to the root of your repository.
+Check out [this example](https://github.com/latticesurgery-com/lattice-surgery-compiler/blob/a7aec567f6cf79f249ff439c9473e2ca01aa9ddf/.pre-commit-config.yaml) to set up pre-commit to run `black`,`isort`,`flake8` and `mypy`.
 
+Follow [this guide](https://pre-commit.com/#install) to set up pre commit. Make sure that the bin of the env where you installed pre-commit is in your `$PATH`. Also if you want to force pre-commit to run on all files, you can use `pre-commit run --all-files`.
 
 #### Enable pre-commit.ci (2 min)
- TODO explain what it does
-
+Runs the pre-commit checks on every pull request. Highly desirable as it can handle all formatting and type checking.
 - Go to https://pre-commit.ci/
 - Log in with Githib
 - Authorize the pre-commit ci github app
